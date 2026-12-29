@@ -164,4 +164,4 @@ The Actions workflow runs Python tests and builds/health-checks a Docker image o
 - Ollama changes question selection, not applicant evaluation; use the same reviewed question packet across applicants for a role where consistency is required.
 - Offline mode, graph execution, parsing, recovery, approval, PDF/JSON generation and Streamlit script interactions are tested. Real Ollama inference, Docker container execution, browser pixel rendering, GitHub Actions execution and macOS setup are not verified here; see docs/EVALUATION.md.
 
-See [project report](docs/PROJECT_REPORT.md), [architecture](docs/ARCHITECTURE.md), [evaluation](docs/EVALUATION.md), [safety](docs/SAFETY.md), and [demo](docs/DEMO.md).
+See , [architecture](docs/ARCHITECTURE.md), [evaluation](docs/EVALUATION.md), [safety](docs/SAFETY.md), and [demo](docs/DEMO.md).
