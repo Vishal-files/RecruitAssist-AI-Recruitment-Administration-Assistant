@@ -1,4 +1,4 @@
-# ◆ RecruitAssist AI · AG-04
+# ◆ RecruitAssist AI
 
 **Multi-agent recruitment administration assistant** for an Agentic AI internship project.
 
