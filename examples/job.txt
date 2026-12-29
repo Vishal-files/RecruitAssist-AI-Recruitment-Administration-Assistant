@@ -1,0 +1,6 @@
+Role: Software Engineering Intern
+Requirements: Python, SQL, FastAPI, Git, Docker, REST APIs
+Responsibilities:
+Develop and maintain backend APIs.
+Test software and document implementation decisions.
+Collaborate with a small engineering team.

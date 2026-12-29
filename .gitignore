@@ -1,0 +1,50 @@
+# Python virtual environments and compiled files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Testing, coverage and build artifacts
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+dist/
+build/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local workspace and editor files
+.DS_Store
+__MACOSX/
+._*
+.vscode/
+.idea/
+.github/modernize/
+
+# Private workflow data and database files
+/data/*
+!/data/.gitkeep
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Runtime-generated reports, uploads and logs
+/exports/
+/uploads/
+/logs/
+*.log
+
+# Local archives
+*.zip

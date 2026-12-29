@@ -1,0 +1,12 @@
+Name: Asha Demo
+asha@example.test
++91 90000 00000
+Education
+B.Tech in Computer Science — Example Institute
+Skills
+Python, FastAPI, SQL, Git, Docker, JavaScript, React
+Experience
+Software development intern, Fictional Labs
+Developed REST APIs and wrote unit tests.
+Projects
+Library management application using Python and SQLite.

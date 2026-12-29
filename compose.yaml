@@ -1,0 +1,21 @@
+services:
+  recruitassist:
+    build: .
+    ports:
+      - "127.0.0.1:8501:8501"
+    environment:
+      RECRUIT_DB: /app/data/workflows.sqlite3
+      RECRUIT_OLLAMA_URL: http://ollama:11434
+      RECRUIT_OLLAMA_MODEL: llama3.2:3b
+    volumes:
+      - recruit_data:/app/data
+    restart: unless-stopped
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ai"]
+    volumes:
+      - ollama_models:/root/.ollama
+    restart: unless-stopped
+volumes:
+  recruit_data:
+  ollama_models:

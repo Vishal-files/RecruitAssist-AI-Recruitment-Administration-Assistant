@@ -1,0 +1,94 @@
+{
+  "workflow_id": "ea2f9a51-6e23-4b90-83ee-fc4b2c399fce",
+  "role": "Software Engineering Intern",
+  "role_topics": [
+    "Docker",
+    "FastAPI",
+    "Git",
+    "Python",
+    "REST APIs",
+    "SQL"
+  ],
+  "questions": [
+    {
+      "id": "s:0:0",
+      "topic": "Docker",
+      "question": "Explain the difference between a Docker image and a running container.",
+      "follow_up": "Ask about the approach and relevant trade-offs."
+    },
+    {
+      "id": "s:1:0",
+      "topic": "FastAPI",
+      "question": "How would you design a FastAPI endpoint with request validation and useful errors?",
+      "follow_up": "Ask about the approach and relevant trade-offs."
+    },
+    {
+      "id": "s:2:0",
+      "topic": "Git",
+      "question": "Explain how branches and commits support a collaborative Git workflow.",
+      "follow_up": "Ask about the approach and relevant trade-offs."
+    },
+    {
+      "id": "s:3:0",
+      "topic": "Python",
+      "question": "How would you structure a Python module for maintainability and testability?",
+      "follow_up": "Ask about the approach and relevant trade-offs."
+    },
+    {
+      "id": "s:4:0",
+      "topic": "REST APIs",
+      "question": "How would you design a REST API resource and select HTTP status codes?",
+      "follow_up": "Ask about the approach and relevant trade-offs."
+    },
+    {
+      "id": "s:5:0",
+      "topic": "SQL",
+      "question": "How would you use joins to combine related data while avoiding duplicate rows?",
+      "follow_up": "Ask about the approach and relevant trade-offs."
+    },
+    {
+      "id": "g:0",
+      "topic": "General",
+      "question": "Describe a project or task relevant to this role. What was your contribution?",
+      "follow_up": "Ask about responsibilities and specific examples."
+    },
+    {
+      "id": "g:1",
+      "topic": "Problem solving",
+      "question": "Walk through how you investigate an unfamiliar technical problem.",
+      "follow_up": "Ask what information and checks you would use."
+    }
+  ],
+  "review": {
+    "reviewer": "Simulated demo reviewer",
+    "at": "2026-12-28T15:35:47.533+00:00",
+    "action": "approve"
+  },
+  "mode": "offline",
+  "notice": "Administrative interview draft approved for export; no candidate assessment or hiring decision.",
+  "candidate_record": {
+    "name": "Asha Demo",
+    "education": [
+      "B.Tech in Computer Science — Example Institute"
+    ],
+    "experience": [
+      "Software development intern, Fictional Labs",
+      "Developed REST APIs and wrote unit tests."
+    ],
+    "projects": [
+      "Library management application using Python and SQLite."
+    ],
+    "skills": [
+      "Docker",
+      "FastAPI",
+      "Git",
+      "JavaScript",
+      "Python",
+      "React",
+      "REST APIs",
+      "SQL",
+      "SQLite"
+    ]
+  },
+  "record_notice": "Unverified source excerpts; verify manually. Contact details omitted."
+}
